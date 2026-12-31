@@ -1,0 +1,46 @@
+node_modules/
+dist/
+.forge/
+.cache/
+*.log
+.vscode/
+*.pyc
+__pycache__/
+examples/cocos-3.8.8/library/
+examples/cocos-3.8.8/temp/
+examples/cocos-3.8.8/local/
+examples/cocos-3.8.8/profiles/
+examples/cocos-3.8.8/build/
+examples/cocos-3.8.8/native/
+examples/cocos-3.8.8/assets/forge/live/
+*.blend1
+
+# Local verification and delivery
+/tests/
+/scripts/check-*.mjs
+/scripts/codex-probe.mjs
+/scripts/deliver-courier.mjs
+/scripts/art-samples.mjs
+/deliverables/
+/candidates/
+/docs/study.png
+*.sqlite*
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+
+# Derived images and superseded art
+/assets/courier-form/reassembled.png
+/assets/courier-v1.png
+/assets/courier-v1/parts/
+/assets/courier-v1/registration.json
+/assets/courier-v1/reassembled.png
+/assets/courier-v1/form/*.png
+/assets/parts.png
+
+# Creator resource copies are generated from the selected project.
+/examples/cocos-3.8.8/build-config.json
+/examples/cocos-3.8.8/assets/resources/*.png
+/examples/cocos-3.8.8/assets/resources/manifest.json

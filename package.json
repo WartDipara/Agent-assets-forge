@@ -1,0 +1,36 @@
+{
+  "name": "agent-assets-forge",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "apps/electron.cjs",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "dev": "node apps/server.mjs",
+    "build": "tsc --noEmit && vite build",
+    "start": "node scripts/launch.mjs",
+    "creator": "node scripts/creator.mjs",
+    "setup": "node scripts/setup.mjs",
+    "check": "npm run build",
+    "creator:prepare": "node scripts/creator.mjs --prepare"
+  },
+  "dependencies": {
+    "fflate": "^0.8.2",
+    "lucide-react": "^0.562.0",
+    "react": "^19.2.1",
+    "react-dom": "^19.2.1",
+    "sharp": "0.35.6",
+    "three": "^0.188.0",
+    "zod": "^4.2.1"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.2",
+    "@types/react-dom": "^19.2.2",
+    "@types/three": "^0.188.0",
+    "electron": "45.5.0",
+    "typescript": "^5.9.3",
+    "vite": "^7.3.0"
+  }
+}

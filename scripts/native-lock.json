@@ -1,0 +1,10 @@
+{
+  "mingw-w64-ucrt-x86_64-gettext-runtime-1.0-2-any.pkg.tar.zst": "9d52ec4e0105073e8926d23a4343a049749c7a266981ca103194951d2c49040b",
+  "mingw-w64-ucrt-x86_64-glib2-2.90.3-2-any.pkg.tar.zst": "414ef2da91e960ca90d1d9ea3167ea57bb0135bfd174b3eda414369d5dd26518",
+  "mingw-w64-ucrt-x86_64-json-c-0.19-2-any.pkg.tar.zst": "e209dfd2e0955a9ab22bf394b13d477b2d24ae2660327e3981651efd464be0d5",
+  "mingw-w64-ucrt-x86_64-libffi-3.8.3-1-any.pkg.tar.zst": "b34142533d04a900377450afd19f634a520cb2bd22d44ab42bdd6de4c35191f5",
+  "mingw-w64-ucrt-x86_64-libiconv-1.19.1-1-any.pkg.tar.zst": "8a45dc317a285a036bddd79e01505d67b79e44ff49fc3f6e7177a5ea98d098cf",
+  "mingw-w64-ucrt-x86_64-libmypaint-1.6.1-5-any.pkg.tar.zst": "d57648965eaba901deee3bd596c150162085b396ced6530bedcff836897bd258",
+  "mingw-w64-ucrt-x86_64-libwinpthread-14.0.0.r98.g19f5121a2-1-any.pkg.tar.zst": "13adabf058d83b01bf504773081cdc9813aa85a9401dad62188cd513d4c56a8a",
+  "mingw-w64-ucrt-x86_64-pcre2-10.50-2-any.pkg.tar.zst": "27d024ddb232d43f899f7f0e858a27606d4948b97b206d9cd1046b0bffc3e9c2"
+}

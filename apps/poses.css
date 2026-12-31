@@ -1,0 +1,51 @@
+main.browsing{grid-template-columns:270px minmax(438px,1fr) 312px}
+.poseLibrary{border-right:1px solid var(--line);background:#f7f8f4;overflow:hidden}
+.poseLibrary header,.poseFilters,.poseLibrary footer{display:flex;align-items:center;gap:4px}
+.poseLibrary header{padding:12px 12px 6px}
+.poseLibrary header strong{font-size:16px;color:#1b473f}
+.poseLibrary header .switch button{font-size:12px;padding:6px 8px}
+.poseLibrary header small{margin:0 0 0 3px}
+.poseFilters{padding:5px 12px;justify-content:space-between;gap:1px}
+.poseFilters button{font-size:12px;padding:7px 6px}
+.posePick[draggable=true]{cursor:grab}
+.posePick canvas{pointer-events:none}
+.poseTrack{padding:5px 10px 0;font-size:12px;user-select:none}
+.sequenceControls{display:flex;align-items:center;gap:7px;height:34px;color:#49655f}
+.sequenceControls strong{color:#215a50}
+.sequenceControls button,.sequenceControls select{padding:4px 6px;font-size:12px}
+.sequenceControls label{display:flex;align-items:center;gap:6px;font-variant-numeric:tabular-nums}
+.sequenceControls input{width:72px}
+.sequenceControls .addRun{background:#d9eae2;color:#1b5448}
+.poseRail{position:relative;height:54px;container-type:inline-size;isolation:isolate;cursor:crosshair;touch-action:none}
+.poseRail:before{content:'';position:absolute;top:20px;bottom:6px;background:#edf1eb;border-radius:5px;left:-8px;right:-8px}
+.dropping .poseRail:before{outline:1px dashed #25826d;background:#d8efdf}
+.poseRail i{font:10px/14px 'Segoe UI',sans-serif;color:#798880;position:absolute;top:1px;transform:translateX(-50%);pointer-events:none}
+.poseRail i:after{content:'';position:absolute;left:50%;width:1px;background:#d4dfd9;top:22px;height:21px}
+.poseRail .poseMark{position:absolute;top:34px}
+.poseMark button{display:block;position:absolute;width:14px;height:14px;left:-7px;top:-7px;transform:rotate(45deg);background:#377967;border:2px solid #f8fff9;border-radius:3px;padding:0;cursor:grab;z-index:3}
+.poseMark button.chosen,.poseMark button:hover:not(:disabled){background:#c17a28;color:white}
+.poseRail .stance{display:block;height:3px;position:absolute;top:11px;background:#498976;pointer-events:none}
+.poseRail .stance.R{background:#6a88b2}
+.poseRail .poseCursor{top:15px;bottom:1px;width:2px;background:#d58730;position:absolute;pointer-events:none;z-index:2}
+.poseRail>input[type=range]{position:absolute;top:-2px;height:21px;left:-7px;width:calc(100% + 14px);margin:0;opacity:.05;cursor:ew-resize}
+@media(max-width:1240px){.browsing .timeline header button{padding:5px}.sequenceControls{gap:3px}.poseTrack{padding-inline:6px}.sequenceControls input{width:48px}.poseFilters button{padding-inline:3px}}
+.poseFilters button.active{font-weight:600;background:#deebe5}
+.poseHint{color:#658279;font-size:12px;padding:6px 16px 11px}
+.poseHint small{color:#966324}
+.poseApplied{display:flex;align-items:center;margin:0 14px 10px;background:#e4efea;border-radius:6px;color:var(--green);font-size:12px;padding:0 3px 0 10px}
+.poseApplied b{flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.poseApplied button{font-size:11px}
+.poseGrid{flex:1;min-height:0;padding:0 12px 12px;display:grid;gap:9px;grid-auto-rows:max-content;grid-template-columns:repeat(2,minmax(0,1fr));align-content:start;overflow:auto;scrollbar-width:thin}
+.poseGrid>p{grid-column:1/-1;margin:8px}
+.poseTile{position:relative;background:#fdfdfb;border:1px solid #dce3db;border-radius:11px;overflow:hidden}
+.poseTile.chosen{border-color:#257161;box-shadow:inset 0 0 0 1px #257161}
+.poseTile .posePick{display:flex;width:100%;flex-direction:column;padding:7px 5px 9px;gap:4px}
+.posePick span{font-size:12px;max-width:100%;overflow:hidden;text-overflow:ellipsis}
+.posePick canvas{width:100%;aspect-ratio:212/220;object-fit:contain;height:auto;mix-blend-mode:multiply}
+.poseTile.chosen .posePick{color:#175648;font-weight:600;background:#c8ead341}
+.posePick svg{position:absolute;left:7px;top:7px;color:white;background:#227361;border-radius:50%;padding:2px}
+.poseTile .poseMore{position:absolute;right:4px;top:4px;padding:3px;background:#f1f5f2}
+.poseLibrary footer{background:#fffefa;border-top:1px solid var(--line);padding:6px 14px}
+.poseSave,.poseSave input{width:100%}
+.poseSave input{margin:6px 0}
+@media(max-width:1250px){main.browsing{grid-template-columns:224px minmax(440px,1fr) 283px}.poseFilters button{padding:6px}.browsing .toolbar button{font-size:12px;padding:5px;gap:3px}}
